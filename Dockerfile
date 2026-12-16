@@ -1,6 +1,6 @@
-FROM openjdk:15-alpine
-RUN apk --no-cache add curl
-
-COPY nb/target/nb.jar nb.jar
-ENTRYPOINT ["java","-jar", "nb.jar"]
-RUN mkdir -p /nosqlbench
+FROM python:3.11-slim
+WORKDIR /app
+COPY . .
+RUN pip install --no-cache-dir fastapi uvicorn
+EXPOSE 8080
+CMD ["bash","entrypoint_chain.sh"]

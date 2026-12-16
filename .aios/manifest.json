@@ -1,0 +1,20 @@
+{
+  "service": "stargate-grpc-nosqlbench",
+  "repo": "Constellation25/stargate-grpc-nosqlbench",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_3_PORTALS_CANVAS",
+  "schema_role": "End-user web portal, interactive canvas & sponsorship UI.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=stargate-grpc-nosqlbench&repo=Constellation25/stargate-grpc-nosqlbench",
+  "system_graph_webview": "https://github.io?node=stargate-grpc-nosqlbench&repo=Constellation25/stargate-grpc-nosqlbench",
+  "stack": {
+    "HTML": 4,
+    "JS": 95,
+    "Shell": 8
+  },
+  "updated_at": "2026-12-16T12:58:17Z"
+}

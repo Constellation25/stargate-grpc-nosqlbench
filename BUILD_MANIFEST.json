@@ -1,0 +1,11 @@
+{
+  "node": "stargate-grpc-nosqlbench",
+  "repo": "Constellation25/stargate-grpc-nosqlbench",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/stargate-grpc-nosqlbench_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 2786,
+  "ts": "2026-12-16T12:58:17Z"
+}
