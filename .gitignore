@@ -15,3 +15,8 @@ bin/**
 **/*.*log
 **/generated
 **/.DS_Store
+.vercel
+node_modules/
+*.bak
+*.log
+__pycache__/
