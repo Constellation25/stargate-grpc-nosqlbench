@@ -1,0 +1,25 @@
+{
+  "repo": "Constellation25/stargate-grpc-nosqlbench",
+  "stack": [
+    ".java(2038)",
+    ".md(168)",
+    ".yaml(97)",
+    ".js(96)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `Constellation25/stargate-grpc-nosqlbench` \u2022 License: `Apache-2.0",
+  "file_count": 2797,
+  "gh_pages_url": "https://constellation25.github.io/stargate-grpc-nosqlbench/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/BUILDING.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/CODE_OF_CONDUCT.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/CONTRIBUTING.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/DOWNLOADS.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/MODULES.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/RELEASENOTES.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/.github/ISSUE_TEMPLATE/bug_report.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/.github/ISSUE_TEMPLATE/feature_request.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/stargate-grpc-nosqlbench/devdocs/INDEX.md"
+  ],
+  "synced_at": "2026-12-21T21:15:16.761487"
+}
